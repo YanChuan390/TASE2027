@@ -17,3 +17,7 @@ h1,.panel h2{font-weight:600}
 .dates-card dd{font-size:14px;white-space:normal}
 .dates-card .conference-date dd{font-size:15px}
 .dates-card .card-footnote{font-size:12px}
+
+/* Emphasise the conference location and dates in the banner. */
+.banner-meta{font-size:18px;font-weight:500;color:#fff}
+@media(max-width:760px){.banner-meta{font-size:16px}}
